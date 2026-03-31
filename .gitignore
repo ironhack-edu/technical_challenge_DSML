@@ -1,0 +1,44 @@
+# =========================================
+# PYTHON
+# =========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# =========================================
+# DATA (keep small dataset ONLY)
+# =========================================
+# Ignore large datasets if added later
+data/*.zip
+data/*.parquet
+data/*.feather
+
+# =========================================
+# MODEL FILES (if any)
+# =========================================
+*.pkl
+*.joblib
+
+# =========================================
+# ENV / SECRETS
+# =========================================
+.env
